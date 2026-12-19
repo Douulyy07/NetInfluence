@@ -1,0 +1,14 @@
+méthode,communautés,communautés ≥ 20 utilisateurs,plus grande (% des nœuds),modularité Q,NMI (vs pays)
+GraphFrames LPA synchrone (maxIter=5),596,60,10.6,0.574,0.514
+GraphFrames LPA synchrone (maxIter=10),394,47,13.6,0.682,0.563
+GraphFrames LPA synchrone (maxIter=20),357,37,13.8,0.719,0.58
+NetworkX LPA asynchrone (exécution 1),662,29,11.6,0.747,0.572
+NetworkX LPA asynchrone (exécution 2),630,32,13.0,0.752,0.578
+NetworkX LPA asynchrone (exécution 3),658,32,11.8,0.737,0.564
+NetworkX LPA asynchrone (exécution 4),678,29,11.7,0.739,0.562
+NetworkX LPA asynchrone (exécution 5),656,28,12.2,0.755,0.57
+NetworkX LPA asynchrone (exécution 6),602,25,15.0,0.756,0.577
+NetworkX LPA asynchrone (exécution 7),624,34,11.6,0.754,0.566
+NetworkX LPA asynchrone (exécution 8),669,33,12.1,0.746,0.569
+NetworkX LPA asynchrone (exécution 9),644,29,11.8,0.753,0.567
+NetworkX LPA asynchrone (exécution 10),657,34,11.8,0.74,0.568
